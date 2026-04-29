@@ -21,7 +21,7 @@ cd apps/carediumx_his
 pre-commit install
 ```
 
-Pre-commit is configured to use the following tools for checking and formatting your code:
+Pre-commit is configured to use the following tools for checking and formatting the code:
 
 - ruff
 - eslint
